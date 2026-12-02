@@ -15,6 +15,12 @@ pip install -r requirements.txt
 
 Prepare the required **datasets and configuration files**.
 
+## 🗂️ Dataset
+
+We have provided the raw text and audio/video features extracted by ImageBind of MOSI, MOSEI, IEMOCAP6, MELD in the following link.
+
+- [BaiduYun Disk](https://pan.baidu.com/s/1B_J_QzbNyzoXxkwtQFJ3jg) `code: smac`
+
 ## 🔥 Train & Eval
 
 ```bash
